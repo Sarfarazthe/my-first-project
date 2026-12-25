@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study Academy",
+  "description": "Single-file online examination, chapter-wise MCQ practice, and student management LMS with local browser storage and ready-to-copy Firebase Console setup rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
